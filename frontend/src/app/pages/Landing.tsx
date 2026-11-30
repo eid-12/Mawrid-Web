@@ -28,10 +28,6 @@ export default function Landing() {
               aria-label={theme === 'light' ? copy.themeDark : copy.themeLight}>
               {theme === 'light' ? <Moon className="w-5 h-5 text-muted-foreground" /> : <Sun className="w-5 h-5 text-muted-foreground" />}
             </button>
-            <Link to={arabic ? '/' : '/ar/'} lang={arabic ? 'en' : 'ar'} dir={arabic ? 'ltr' : 'rtl'}
-              className="px-2 py-2 text-sm font-medium underline underline-offset-4 hover:text-primary">
-              {copy.switchLanguage}
-            </Link>
             <Button variant="secondary" onClick={() => navigate('/login')}>{copy.login}</Button>
           </div>
         </div>
