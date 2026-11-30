@@ -1,0 +1,16 @@
+# Mawrid
+
+> Mawrid is a university equipment lending application for finding equipment, requesting loans and following booking requests.
+
+Base URL: https://mawrid.cloudbase.website/
+
+The public pages introduce the service. Equipment requests and account operations require a verified university account and the appropriate college role. Public documentation does not grant access to private equipment or booking records.
+
+## Public pages
+
+- [Mawrid](https://mawrid.cloudbase.website/): English overview of equipment lending and request tracking.
+- [Arabic overview](https://mawrid.cloudbase.website/ar/): Arabic overview of the same service.
+
+## Source and documentation
+
+- [Project repository](https://github.com/eid-12/Mawrid-Web): Source code and setup documentation.
